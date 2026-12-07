@@ -32,26 +32,23 @@ Each new style has a screenshot below. The styles use the app's current lyrics, 
 
 ## Visualization Styles
 
-| Ship | Fisheye |
+| Style | Style |
 |:---:|:---:|
+| **Ship** | **Fisheye** |
 | <img src="docs/images/style-ship.png" alt="Ship style" width="420"> | <img src="docs/images/style-fisheye.png" alt="Fisheye style" width="420"> |
 | Words stack into a wall that drifts in 3D. The word being sung pops forward on a highlight box. | A convex stack of words under a WebGL glass-lens shader. The word being sung sits closest to the glass. |
 | **Fisheye Visual** | **Visual** |
 | <img src="docs/images/style-fisheye-visual.png" alt="Fisheye Visual style" width="420"> | <img src="docs/images/style-visual.png" alt="Visual style" width="420"> |
 | The same WebGL lens, with matching Fluent icons beside the words. | One word at a time, with a matching icon or emoji popping in beside it. |
-
 | **Lines** | **Code** |
 | <img src="docs/images/style-lines.png" alt="Lines style" width="420"> | <img src="docs/images/style-code.png" alt="Code style" width="420"> |
 | Whole lyric lines scroll smoothly while each sung word fills with colour. | Lyrics type into an editor with syntax colours and a blinking cursor. |
-
 | **Messages** | **Messages Visual** |
 | <img src="docs/images/style-messages.png" alt="Messages style" width="420"> | <img src="docs/images/style-messages-visual.png" alt="Messages Visual style" width="420"> |
 | Lyrics arrive as chat bubbles, switching sides after pauses in the song. | The chat style adds matching icons or emoji beside words when available. |
-
 | **Constellation** | **Slot Machine** |
 | <img src="docs/images/style-constellation.png" alt="Constellation style" width="420"> | <img src="docs/images/style-slot.png" alt="Slot Machine style" width="420"> |
 | Each lyric becomes a star in a glowing constellation as the line is sung. | Each word spins through other words from the song before landing on the sung word. |
-
 | **Code Visual** | |
 | <img src="docs/images/style-code-visual.png" alt="Code Visual style" width="420"> | |
 | The Code style with matching icons or emoji beside words when available. | |
