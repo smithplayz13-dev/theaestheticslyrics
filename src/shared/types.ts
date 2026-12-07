@@ -1,5 +1,17 @@
-/** The four display styles, mirroring Verci's menu. */
-export type StyleId = 'ship' | 'fisheye' | 'fisheye-visual' | 'visual' | 'codestyle'
+/** Available lyric visualization styles. */
+export type StyleId =
+  | 'ship'
+  | 'fisheye'
+  | 'fisheye-visual'
+  | 'visual'
+  | 'lines'
+  | 'code'
+  | 'code-visual'
+  | 'messages'
+  | 'messages-visual'
+  | 'constellation'
+  | 'slot'
+  | 'codestyle'
 
 /** Where the words show: the lock-style screen, or an always-on overlay. */
 export type ShowOn = 'lock' | 'always'
@@ -148,6 +160,13 @@ export const STYLE_IDS: readonly StyleId[] = [
   'fisheye',
   'fisheye-visual',
   'visual',
+  'lines',
+  'code',
+  'code-visual',
+  'messages',
+  'messages-visual',
+  'constellation',
+  'slot',
   'codestyle'
 ]
 
@@ -156,5 +175,12 @@ export const STYLE_LABELS: Record<StyleId, string> = {
   fisheye: 'Fisheye',
   'fisheye-visual': 'Fisheye Visual',
   visual: 'Visual',
+  lines: 'Lines',
+  code: 'Code',
+  'code-visual': 'Code Visual',
+  messages: 'Messages',
+  'messages-visual': 'Messages Visual',
+  constellation: 'Constellation',
+  slot: 'Slot Machine',
   codestyle: 'Codestyle'
 }

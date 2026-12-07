@@ -24,7 +24,13 @@ It's a Windows take on [Verci](https://verci.xyz), a Mac app. It's free and open
 
 **Tip:** to put an icon on your desktop, right-click `theaestheticslyrics.exe`, then **Show more options → Send to → Desktop (create shortcut)**. Opening that icon while the app is already running shows the lyrics right away.
 
-## Five Visualization Styles
+## What's new in 1.4.0
+
+Version 1.4.0 adds seven lyric visualization styles: **Lines**, **Code**, **Code Visual**, **Messages**, **Messages Visual**, **Constellation**, and **Slot Machine**. They appear in the tray's **Style** menu alongside Ship, Fisheye, Visual, and the 1.3.0 **Codestyle** style. Code and Codestyle are separate visualizations.
+
+Each new style has a screenshot below. The styles use the app's current lyrics, palette, timing, and display renderer, while the 1.3.0 Ambient Mode and other existing features remain available.
+
+## Visualization Styles
 
 | Ship | Fisheye |
 |:---:|:---:|
@@ -33,6 +39,22 @@ It's a Windows take on [Verci](https://verci.xyz), a Mac app. It's free and open
 | **Fisheye Visual** | **Visual** |
 | <img src="docs/images/style-fisheye-visual.png" alt="Fisheye Visual style" width="420"> | <img src="docs/images/style-visual.png" alt="Visual style" width="420"> |
 | The same WebGL lens, with matching Fluent icons beside the words. | One word at a time, with a matching icon or emoji popping in beside it. |
+
+| **Lines** | **Code** |
+| <img src="docs/images/style-lines.png" alt="Lines style" width="420"> | <img src="docs/images/style-code.png" alt="Code style" width="420"> |
+| Whole lyric lines scroll smoothly while each sung word fills with colour. | Lyrics type into an editor with syntax colours and a blinking cursor. |
+
+| **Messages** | **Messages Visual** |
+| <img src="docs/images/style-messages.png" alt="Messages style" width="420"> | <img src="docs/images/style-messages-visual.png" alt="Messages Visual style" width="420"> |
+| Lyrics arrive as chat bubbles, switching sides after pauses in the song. | The chat style adds matching icons or emoji beside words when available. |
+
+| **Constellation** | **Slot Machine** |
+| <img src="docs/images/style-constellation.png" alt="Constellation style" width="420"> | <img src="docs/images/style-slot.png" alt="Slot Machine style" width="420"> |
+| Each lyric becomes a star in a glowing constellation as the line is sung. | Each word spins through other words from the song before landing on the sung word. |
+
+| **Code Visual** | |
+| <img src="docs/images/style-code-visual.png" alt="Code Visual style" width="420"> | |
+| The Code style with matching icons or emoji beside words when available. | |
 
 ### Codestyle (New!)
 A developer-focused coding environment aesthetic. Lyrics are rendered as tokenized syntax within an authentic code editor canvas featuring line numbers, keyword highlight boxes, active line indicator, and an editor status bar. Codestyle features an **invariant dark gradient background** (`#0b0a09` &rarr; `#060607` &rarr; `#000000`) that preserves its distinct terminal identity across all playback states and transitions.
@@ -86,7 +108,7 @@ Pick one in tray → **Show Lyrics**.
 | Setting | What it does |
 |---|---|
 | **Display** | Picks the monitor the lyrics appear on. |
-| **Style** | Ship, Fisheye, Fisheye Visual, Visual, or Codestyle. |
+| **Style** | Ship, Fisheye, Fisheye Visual, Visual, Lines, Code, Code Visual, Messages, Messages Visual, Constellation, Slot Machine, or Codestyle. |
 | **Ambient Mode (Fullscreen Player)** | Toggles the split-screen player with album art card and controls (hotkey **A**). |
 | **Timing** | Shifts the words earlier or later. Bluetooth headphones usually need *0.25–0.5 s Later*. |
 | **Precise Word Timing (NetEase)** | Uses real per-word timing when NetEase has the song in *Automatic*. |

@@ -1,4 +1,5 @@
 import '../css/stage.css'
+import '../css/added-styles.css'
 import { DEFAULT_PALETTE } from '@shared/palette-defaults'
 import type { StageState } from '@shared/ipc'
 import type { Palette, ShowOn, StyleId } from '@shared/types'

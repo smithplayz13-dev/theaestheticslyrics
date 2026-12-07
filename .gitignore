@@ -7,3 +7,6 @@ snapshots/
 .claude/
 # Paste your Musixmatch key into src/main/secrets.ts locally; never commit it.
 src/main/secrets.ts
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
